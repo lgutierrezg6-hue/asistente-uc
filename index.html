@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Universidad Central - UC</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 40px;
+            background-color: #f4f6f8;
+            text-align: center;
+        }
+
+        .contenedor {
+            max-width: 750px;
+            margin: auto;
+            background-color: white;
+            padding: 40px;
+            border-radius: 15px;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+        }
+
+        h1 {
+            color: #1a237e;
+            margin-bottom: 10px;
+        }
+
+        h2 {
+            color: #333333;
+            margin-top: 5px;
+        }
+
+        p {
+            color: #555555;
+            font-size: 18px;
+            line-height: 1.6;
+        }
+
+        .info {
+            margin-top: 20px;
+            padding: 15px;
+            background-color: #e8eaf6;
+            border-radius: 8px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="contenedor">
+        <h1>Universidad Central - UC</h1>
+        <h2>Asistente Virtual Vanessa</h2>
+        
+        <p>Bienvenido al portal de la Universidad Central.</p>
+
+        <div class="info">
+            <p>🤖 Puedes realizar tus consultas sobre programas, ubicación y horarios utilizando el chat interactivo en la esquina inferior derecha.</p>
+        </div>
+    </div>
+
+    <!-- WIDGET OFICIAL DE DIALOGFLOW -->
+    <script src="https://www.gstatic.com/dialogflow-console/fast/messenger/bootstrap.js?v=1"></script>
+    <df-messenger
+        chat-title="Vanessa UC"
+        agent-id="4c7a94a3-9ed8-4515-8c8b-2c9994fabb5d"
+        language-code="es">
+    </df-messenger>
+
+</body>
+
+</html>
